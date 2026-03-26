@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Temp files
+tmp/
+
+# OS
+.DS_Store
